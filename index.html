@@ -1307,7 +1307,7 @@ document.addEventListener('keydown',e=>{
 const star=(c)=>'<svg viewBox="0 0 100 100"><polygon fill="'+c+'" points="50,2 62,36 98,38 69,60 79,96 50,75 21,96 31,60 2,38 38,36"/></svg>';
 const add=(sec,html)=>{const s=document.querySelector(sec);if(s)s.insertAdjacentHTML('beforeend',html)};
 const S=(c,w,st)=>'<div class="zs" style="width:'+w+';height:'+w+';'+st+'">'+star(c)+'</div>';
-const TR={'Stage 2027':'Internship 2027','Qui je suis':'Who I am','10 savoir-faire':'10 skills','5 projets':'5 projects','Dis-moi oui':'Say yes'};
+const TR={'Stage 2027':'2027 Internship','Qui je suis':'Who am I','10 savoir-faire':'10 skills','5 projets':'5 projects','Dis-moi oui':'Say yes'};
 const T=(cls,t,st)=>'<div class="zt '+cls+'" style="'+st+'"><span class="hw-fr">'+t+'</span><span class="hw-en">'+(TR[t]||t)+'</span></div>';
 const SC=(t,c,fs,st)=>'<div class="zsc" style="color:'+c+';font-size:'+fs+';'+st+'">'+t+'</div>';
 document.querySelectorAll('.h-big').forEach(()=>{});
