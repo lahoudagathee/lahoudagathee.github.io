@@ -636,6 +636,43 @@ nav{mix-blend-mode:normal!important;background:var(--ink);padding:.8rem 2.5rem!i
 .pg .mc{position:absolute;font-family:var(--cond);font-size:clamp(.55rem,1.3vw,.85rem);letter-spacing:.16em;text-transform:uppercase;z-index:3}
 .pg .ms{position:absolute;width:var(--w);aspect-ratio:1;z-index:2;animation:zspin 18s linear infinite}
 @media(max-width:700px){.sp{width:100%}.pg .nr-no{display:none!important}}
+/* penderie zine */
+.wd-grid{gap:0!important}
+.wc{overflow:hidden}
+.wc:nth-child(1){background:var(--pk)!important}
+.wc:nth-child(2){background:var(--yl)!important}
+.wc:nth-child(3){background:#fff!important}
+.wc:nth-child(4){background:var(--ink)!important;color:#fff}
+.wc:nth-child(4) .wc-n,.wc:nth-child(4) .wc-a,.wc:nth-child(4) .wc-t b{color:#fff!important}
+.wc:nth-child(4) .wc-t i{color:var(--yl)!important}
+.wc:nth-child(1) .wc-t i{color:#fff!important}
+.wc:hover,.wc.on{transform:rotate(-1.5deg) translateY(-6px) scale(1.02)!important;z-index:3;box-shadow:8px 8px 0 var(--ink)}
+.wc:nth-child(1):hover{background:var(--yl)!important}
+.wc:nth-child(2):hover{background:var(--pk)!important}
+.wc:nth-child(3):hover{background:var(--yl)!important}
+.wc:nth-child(4):hover{background:var(--pk)!important}
+.wc:nth-child(4):hover .wc-t i{color:#fff!important}
+.wc-svg{filter:drop-shadow(6px 6px 0 var(--ink));transition:transform .3s}
+.wc:nth-child(4) .wc-svg{filter:drop-shadow(6px 6px 0 var(--pk))}
+.wc:hover .wc-svg{transform:rotate(4deg) scale(1.04)}
+.wc-svg .gb{fill:var(--c,#fff)!important}
+.wc:nth-child(1) .gb{--c:var(--yl)}
+.wc:nth-child(2) .gb{--c:var(--pk)}
+.wc:nth-child(3) .gb{--c:var(--pk)}
+.wc:nth-child(4) .gb{--c:var(--yl)}
+.wc-svg path,.wc-svg circle{stroke-width:3.4!important;stroke-linejoin:round;stroke-linecap:round;stroke:var(--ink)!important}
+.wc-svg .hk,.wc-svg .hb{fill:none!important;stroke:var(--ink)!important}
+.wc:nth-child(4) .hk,.wc:nth-child(4) .hb{stroke:#fff!important}
+.wc-svg circle{fill:var(--ink)!important}
+.wc:nth-child(4) .wc-svg .gm path:not(.gb){stroke:var(--ink)!important}
+.wc-svg .gm path:not(.gb){fill:none!important;stroke-width:2.6!important;opacity:1!important}
+.wc-t i,.wc-t b,.wc-n,.wc-a{opacity:1!important}
+.wc:nth-child(1) .wc-t i,.wc:nth-child(2) .wc-t i,.wc:nth-child(3) .wc-t i{color:var(--ink)!important}
+.wc:nth-child(1):hover .wc-t i,.wc:nth-child(2):hover .wc-t i,.wc:nth-child(3):hover .wc-t i{color:var(--ink)!important}
+.wc:nth-child(4) .wc-t i{color:var(--yl)!important;-webkit-text-stroke:.8px var(--yl)}
+.wc:nth-child(4):hover .wc-t i{color:#fff!important;-webkit-text-stroke:.8px #fff}
+.wc-n i{color:inherit!important;opacity:.7}
+.wc:nth-child(4) .wc-n i{color:#fff!important}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 </head>
